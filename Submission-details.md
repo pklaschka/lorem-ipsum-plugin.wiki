@@ -1,4 +1,3 @@
-# Submission data
 Texts etc. for the submission at console.adobe.io
 
 ## Publisher name
