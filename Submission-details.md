@@ -22,7 +22,7 @@ Insert placeholder text
 ```
 ### German
 ```
-Platzhaltertext 
+Platzhaltertext einfügen leicht gemacht
 ```
 
 ## Support url
@@ -42,7 +42,11 @@ Last but not least: I’m always happy to listen to feedback. Therefore, if you 
 
 ### German
 ```
+Platzhaltertexte einfügen wie es sein sollte: So einfach wie möglich, so anpassbar wie nötig.
 
+Wählen Sie einfach eine oder mehrere Textebenen aus und rufen Sie das Plugin vom Plugin-Menü oder über "Strg+Alt+L" auf Windows bzw. "Cmd+Opt+L" auf macOS auf.
+
+Zu guter Letzt: Ich freue mich immer über Feedback. Wenn Sie also Bugs, Wünsche, Anregungen oder sonstiges Feedback haben, machen Sie gerne von dem Kontaktformular auf meiner Website Gebrauch.
 ```
 
 ## Keywords
